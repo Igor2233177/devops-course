@@ -1,0 +1,10 @@
+Package: count-files
+Version: 1.0-1
+Section: utils
+Priority: optional
+Architecture: all
+Depends: bash, findutils, coreutils
+Maintainer: Igor2233177
+Description: Script to count regular files in /etc
+ A Bash script that counts regular files in the /etc
+ directory, excluding directories and symbolic links.
